@@ -12,3 +12,4 @@
 
 - Taking part in MLH Global Hack Week: Open Source Week
 - Working through the GitHub Skills Introduction to GitHub exercise
+- Completed the exercise steps: created a branch, committed a file, opened a pull request and merged it
